@@ -2,7 +2,7 @@
 
 # 95-733 Internet of Things
 
-### Review Notes for Final Exam 
+### Review Notes for Final Exam
 
 ### Primary article: Enabling the Internet of Things
 
@@ -38,10 +38,16 @@
 + AJAX interactions
 + WebSockets
 
+### Two additional HTTP approaches
+
++ Server-Sent Events (SSE)
++ Webhooks
+
 ### Web sockets lecture notes
 
 + Web sockets in Javascript
 + Websockets are supported in a variety of languages (e.g. JEE)
++ Node-red has a web socket node
 
 ### The publish subscribe pattern and MQTT lecture notes
 
@@ -120,7 +126,7 @@
 
 
 
-### Self-sovereign Identity and Blockchains lecture notes (Not covered in F25)
+### Self-sovereign Identity and Blockchains lecture notes (Not covered in F26)
 
 + SSI Offline
 + SSI Online
@@ -133,6 +139,8 @@
 + Human Services
 + Safety
 + Conservation
++ BART API
++ Example from IBM
 
 ### Google Charts
 
@@ -188,8 +196,10 @@
 + Visualization with Google Charts
 
 
-### Review Project 3 (In Fall 2025, an in-class demo was provided)
+### Review Project 3 (In Fall 2026, this was demonstrated in class)
 
 + BLE and the LightBlue phone application
-+ BLE to a Node-RED gateway
-+ Visualization of light values on a browser
++ BLE to a Node-RED BLE node
++ Node-red to MQTT
++ Browser subscribes to MQTT over websockets
++ Visualization of light values on a browser with Google charts
