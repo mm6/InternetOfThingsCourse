@@ -21,7 +21,7 @@
     + centralized IoT service
 + Infrared beacons and URLs from Cooltown
 + Requirements for connecting directly to the internet and how that impacts cost and power consumption
-+ low performance communication standards: ZigBee, 6LoWPAN, Bluetooth Classic
++ low performance communication standards: ZigBee, 6LoWPAN, Bluetooth LE
 + proximity sharing
 + discovery and trust
 + edge computing and cloudlets
@@ -53,7 +53,7 @@
 
 + Decoupling
 + MQTT
-+ MQTT message format
++ MQTT client types (publisher and subscriber)
 + MQTT and web sockets
 + Durable and non-durable subscriptions
 + MQTT last will and testament
@@ -62,11 +62,12 @@
 
 ### Seminal article: The Computer for the 21st Century, 1991
 
++ Computers disappear into the background
 + Tabs, pads, and boards
 + Ubiquitous computing
 + The active badge
 + Scrap computers
-+ Example use case
+
 
 ### Primary article: People, Places, Things: Web Presence for the Real World
 
@@ -78,10 +79,10 @@
     + low barrier to entry
     + device, language, and service independent protocol
     + content evolution and not interface heterogeneity
-    + depth and higher-level content-provision services
     + Ubiquity
     + eSquirt
     + ID resolution
++ Place managers
 
 ### Primary article: Sensor Andrew at Carnegie Mellon
 
@@ -98,12 +99,12 @@
 + LoRaWAN
 + LPWAN
 + LoRaBug
-+ Use Case
 
 ### Microcontrollers and PAN Protocols lecture notes
 
 + Smart connected products changing established industries
 + What is a micro controller?
++ What is a PAN?
 + Capabilities of smart connected products:
      Monitoring, Control, Optimization, Autonomy
 + EnOcean, ZigBee, Thread, Bluetooth, Wi-Fi, 802.15.4 and 6LoWPAN
@@ -115,7 +116,7 @@
 + GAP
 + GATT
 + Profiles, Services, and Characteristics
-+ Review code presented in class
++ Review BLE code presented in class
 
 ### Web of Things Architecture at W3C
 
@@ -123,9 +124,7 @@
 + Servient
 + Properties, Events, Actions
 + Thing Description (TD)
-+ WoT Scrpting API
-
-
++ WoT Scripting API
 
 ### Self-sovereign Identity and Blockchains lecture notes (Not covered in F26)
 
@@ -141,7 +140,7 @@
 + Safety
 + Conservation
 + BART API
-+ Example from IBM
++ Example from IBM on water conservation
 
 ### Google Charts
 
