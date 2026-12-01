@@ -121,6 +121,7 @@
 
 + [Jeff Jaffe (W3C) at Industry of Things World video](https://www.youtube.com/watch?v=VKKxnk-aRhY&feature=youtu.be&list=PLEyJjfPQS2aCnJ7fktjgmnwvl_RmsvQbd)
 + Servient
++ Properties, Events, Actions
 + Thing Description (TD)
 + WoT Scrpting API
 
@@ -175,6 +176,11 @@
 ### Flow Programming and Edge Analytics
 
 + Node-Red
++ Flow based programming
++ Nodes
++ Messages (msg.payload)
++ HTTP Nodes, MQTT Nodes, Websocket Nodes, SSE Nodes
++ Integration role at the edge
 
 ### Review Project 1
 
