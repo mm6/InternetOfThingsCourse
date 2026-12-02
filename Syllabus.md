@@ -42,7 +42,6 @@ ability, speak with your instructor.
 There will be three programming projects equally weighted (40%).
 The third project will be a small group project (between one and three people) with a short presentation.
 
-The Final Exam is scheduled for Thursday, December 10, 1:00 - 4:00 PM in HBH 2009
 <!--
 You may replace the third project with a presentation on an IoT related topic. The presentation might demonstrate an interesting technology in action or might be a review of a published paper.
 
